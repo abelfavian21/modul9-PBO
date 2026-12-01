@@ -2,7 +2,7 @@ public class Lingkaran extends methodAbstract {
     int jariJari = 7;
 
     public int luas() {
-        return (int) Math.round(Math.PI * jariJari * jariJari); //mathround = membulatkan bilangan desimal
+        return (int) Math.round(Math.PI * jariJari * jariJari); //mathround = membulatkan bilangan ke bilangan terdekat
     }
 
     public int keliling() {
